@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning-Driven Development"
+  short_description: "Learn while building software"
+  default_prompt: "Use learning-driven-development to guide me through this software task. Start in Learning mode unless I specify otherwise."
